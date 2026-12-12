@@ -25,7 +25,7 @@ Key areas:
 - Performance trends over time
 - Comparison between teams
 
-[View project](projects/team-performance-analysis/)
+[View project](https://github.com/users/LanceProgrammer7/projects/8/views/1)
 ### 2. Player Performance Analysis
 Examined player statistics to compare performance across
 [position/season/competition].
@@ -37,7 +37,7 @@ Key areas:
 - Player comparisons
 - Performance trends
 
-[View project](projects/player-performance-analysis/)
+[View project](https://github.com/users/LanceProgrammer7/projects/9/views/1)
 ### 3. Match Prediction
 Built a baseline model to estimate match outcomes using historical data.
 
@@ -50,7 +50,7 @@ Features considered:
 
 The model is intended for analytical and educational purposes. Predictions
 should not be interpreted as guarantees of future results.
-[View project](projects/match-prediction/)
+[View project](https://github.com/users/LanceProgrammer7/projects/10/views/1)
 
 ## Potential Key Findings
 Examples of findings from the projects include:
