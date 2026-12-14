@@ -49,7 +49,7 @@ Features considered:
 - League position or ranking
 
 The model is intended for analytical and educational purposes. Predictions
-should not be interpreted as guarantees of future results.
+should not be interpreted as guarantees of future results.  
 [View project](/match-prediction.md)
 
 ## Potential Key Findings
